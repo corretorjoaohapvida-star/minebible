@@ -1,0 +1,14 @@
+.mini-discount-dialog{box-sizing:border-box;width:calc(100% - 28px);max-width:470px;max-height:92dvh;overflow:auto;border:1px solid #e7ccd8;border-radius:22px;background:#fffaf6;color:#352832;padding:30px 25px 20px;text-align:center;box-shadow:0 24px 80px #35283240}
+.mini-discount-dialog::backdrop{background:#281923bc}.mini-discount-dialog *{box-sizing:border-box}
+.mini-discount-close{position:absolute;right:6px;top:3px;border:0;background:transparent;color:#795665;font-size:28px;width:44px;height:44px;cursor:pointer}
+.mini-discount-kicker{font:700 10px/1.5 'DM Sans',sans-serif;letter-spacing:1.3px;color:#b72c61;margin:8px 0 12px}
+.mini-discount-dialog h2{font:700 27px/1.2 'Playfair Display',Georgia,serif;margin:0 0 14px}
+.mini-discount-dialog>img{display:block;width:100%;height:150px;object-fit:cover;object-position:center 52%;border-radius:14px;margin:0 0 15px}
+.mini-discount-dialog>p:not(.mini-discount-kicker){font-size:13px;line-height:1.6;margin:12px 0}
+.mini-discount-price{background:#fce8f0;border-radius:14px;padding:12px;display:grid;gap:3px;font-size:12px}.mini-discount-price del{margin-left:5px}.mini-discount-price strong{font:700 43px/1.15 'Playfair Display',Georgia,serif;color:#b72c61}
+.mini-discount-dialog .mini-discount-difference{font-weight:700;color:#954b72;font-size:12px;margin:10px 0 16px}
+.mini-discount-accept{display:flex;align-items:center;justify-content:center;min-height:54px;background:#b72c61;color:#fffaf6;border-radius:12px;font-size:12px;font-weight:700;line-height:1.5;padding:12px;text-decoration:none}
+.mini-discount-decline{display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 4px;font-size:12px;color:#725767;text-decoration:underline;line-height:1.5;margin-top:5px}
+.mini-discount-dialog .mini-discount-note{font-size:10px!important;color:#8b7381;margin-bottom:0!important}
+.mini-discount-dialog a:focus-visible,.mini-discount-close:focus-visible{outline:3px solid #9b6b83;outline-offset:3px}
+@media(max-width:360px){.mini-discount-dialog{padding:28px 17px 17px}.mini-discount-dialog h2{font-size:24px}.mini-discount-dialog>img{height:120px}.mini-discount-accept{font-size:11px}}
