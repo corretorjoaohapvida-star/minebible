@@ -1,0 +1,268 @@
+[
+  {
+    "category": "women",
+    "title": "Pink Floral",
+    "image": "assets/women-01.webp",
+    "width": 592,
+    "height": 769
+  },
+  {
+    "category": "women",
+    "title": "Red Floral",
+    "image": "assets/women-02.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Butterflies I",
+    "image": "assets/women-03.webp",
+    "width": 592,
+    "height": 769
+  },
+  {
+    "category": "women",
+    "title": "Pastel Butterflies",
+    "image": "assets/women-04.webp",
+    "width": 592,
+    "height": 769
+  },
+  {
+    "category": "women",
+    "title": "Pink Butterfly",
+    "image": "assets/women-05.webp",
+    "width": 591,
+    "height": 769
+  },
+  {
+    "category": "women",
+    "title": "Yellow Floral",
+    "image": "assets/women-06.webp",
+    "width": 591,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Delicate Floral",
+    "image": "assets/women-07.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Lilac Butterflies",
+    "image": "assets/women-08.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Blue Butterfly",
+    "image": "assets/women-09.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Blue Butterfly Ii",
+    "image": "assets/women-10.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Pink Floral Ii",
+    "image": "assets/women-11.webp",
+    "width": 591,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Pastel Floral",
+    "image": "assets/women-12.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Blue Floral",
+    "image": "assets/women-13.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Lion 01",
+    "image": "assets/women-14.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Lion 02",
+    "image": "assets/women-15.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Lion 03",
+    "image": "assets/women-16.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Lion 04",
+    "image": "assets/women-17.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "women",
+    "title": "Lion 05",
+    "image": "assets/women-18.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Delicate Foliage",
+    "image": "assets/children-01.webp",
+    "width": 591,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Delicate Foliage Ii",
+    "image": "assets/children-02.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Delicate I",
+    "image": "assets/children-03.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Delicate Pink",
+    "image": "assets/children-04.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Delicate Pink Floral",
+    "image": "assets/children-05.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Delicate Ii",
+    "image": "assets/children-06.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Delicate Cross",
+    "image": "assets/children-07.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Boy",
+    "image": "assets/children-08.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Blue Cross",
+    "image": "assets/children-09.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "children",
+    "title": "Delicate White",
+    "image": "assets/children-10.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 01",
+    "image": "assets/men-01.webp",
+    "width": 592,
+    "height": 769
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 02",
+    "image": "assets/men-02.webp",
+    "width": 591,
+    "height": 768
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 03",
+    "image": "assets/men-03.webp",
+    "width": 592,
+    "height": 769
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 04",
+    "image": "assets/men-04.webp",
+    "width": 591,
+    "height": 769
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 05",
+    "image": "assets/men-05.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 06",
+    "image": "assets/men-06.webp",
+    "width": 592,
+    "height": 769
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 07",
+    "image": "assets/men-07.webp",
+    "width": 592,
+    "height": 769
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 08",
+    "image": "assets/men-08.webp",
+    "width": 592,
+    "height": 768
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 09",
+    "image": "assets/men-09.webp",
+    "width": 591,
+    "height": 768
+  },
+  {
+    "category": "men",
+    "title": "Men’s design 10",
+    "image": "assets/men-10.webp",
+    "width": 591,
+    "height": 768
+  }
+]

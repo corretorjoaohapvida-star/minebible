@@ -1,0 +1,25 @@
+/* Product palette only. The reference page supplies the layout and typography. */
+:root{--background:#fffaf6;--cream:#fffaf6;--foreground:#352832;--wine:#352832;--card-foreground:#352832;--primary:#b72c61;--rose:#b72c61;--blush:#fce8f0;--sage:#f8eaf0;--success:#954b72;--muted:#f9eff3;--muted-foreground:#786471;--border:#efdae2;--gold:#edcf9e;--gold-deep:#9a742e;--chat:#f7eef2;--chat-reply:#fce8f0}
+.headline-highlight{color:#b72c61}.btn-success{background:#b72c61;color:#fffaf6}.btn-primary{background:linear-gradient(135deg,#c44176,#a72455);color:white}.craft-progress .is-done{color:#954b72}.catalog-grid figure[hidden]{display:none!important}.lina-proof-copy{justify-content:center}.lina-proof-copy strong{font-size:11px}.catalog-image{aspect-ratio:5/6.5;max-height:300px}.guarantee-seal{border-radius:12px;width:105px;height:140px}.image-dialog img{display:block}.sticky-buy a:last-child{background:#b72c61;color:white}#checkout-message{padding:48px 26px 28px;max-width:440px}.craft-print-studio{background:#f8eaf0}.craft-panel input:focus{outline-color:#b72c61}.plan-label{color:#954b72}body{padding-bottom:0}@media(max-width:639px){body{padding-bottom:92px}.catalog-image{max-height:235px}.closing-links .btn-base{font-size:10px}.sticky-buy a{min-width:0;flex:1;max-width:240px}}@media(prefers-reduced-motion:reduce){.marquee-track{animation:none!important}}
+
+/* No fixed purchase bar, as requested. */
+@media(max-width:639px){body{padding-bottom:0}}
+
+/* Mobile finishing pass, 18 Nov 2026. */
+html{scroll-padding-top:64px}button,a,input{touch-action:manipulation}.portrait{width:160px;height:160px}
+@media(max-width:639px){
+input,select,textarea{font-size:16px!important}
+.bf-included li,.bf-excluded li{font-size:11px;line-height:1.55}
+.bf-comparison th,.bf-comparison td{font-size:10px}
+.bf-buy{min-height:52px;font-size:10px}
+.bf-photo-note{font-size:9px}
+summary{min-height:48px;align-content:center}
+.image-dialog>button{min-width:44px;min-height:44px}
+.portrait{width:160px;height:160px}
+}
+
+.english-plan-note{text-align:center;color:#954b72;font-size:11px;font-weight:600;margin:0 0 8px;line-height:1.5}
+
+.offer-countdown-bar{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:center;gap:12px;min-height:42px;padding:7px 12px;background:#b72c61;color:#fffaf6;font-size:13px;font-weight:700;line-height:1.25}.offer-countdown-label{display:flex;align-items:center;gap:5px}.offer-countdown-pill{display:inline-flex;align-items:center;gap:8px;background:#8f204c;padding:6px 13px;border-radius:999px}.countdown-clock{color:#ffe0ec;font-size:17px;line-height:1}#offer-countdown{font-variant-numeric:tabular-nums;letter-spacing:2px;min-width:49px}.offer-expired{opacity:.5;cursor:default}@media(max-width:360px){.offer-countdown-bar{gap:8px;font-size:12px}}
+
+@media(max-width:639px){.offer-countdown-bar{gap:8px;font-size:10px;padding-inline:8px}.offer-countdown-pill{padding:6px 9px}}
